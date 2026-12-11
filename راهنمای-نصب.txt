@@ -1,0 +1,16 @@
+NOVA AI — راهنمای نصب
+۱) Node.js نسخه ۱۸ یا جدیدتر را نصب کن.
+۲) داخل پوشه پروژه CMD باز کن و اجرا کن: npm install
+۳) فایل .env.example را به .env تغییر نام بده.
+۴) داخل .env کلید API معتبر را در AI_API_KEY وارد کن.
+۵) اجرا کن: npm start
+۶) مرورگر: http://localhost:3000
+
+انتشار Render:
+- پروژه را در GitHub بارگذاری کن.
+- در Render یک Web Service از مخزن بساز.
+- Build Command: npm install
+- Start Command: npm start
+- در Environment Variables مقادیر AI_API_KEY، AI_BASE_URL و AI_MODEL را وارد کن.
+- Deploy را بزن.
+توجه: بدون API key و سرویس مدل، پاسخ هوشمند واقعی ممکن نیست. کلید را داخل پوشه public یا GitHub قرار نده. این نسخه چت متنی و تاریخچه محلی دارد؛ امکانات عکس/PDF/صوت/حساب کاربری هنوز اضافه نشده‌اند.
